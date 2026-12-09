@@ -2,22 +2,11 @@
   <img src="./assets/banner.png" alt="José Salas · Data Scientist · ML / AI Engineer · Keep calm and ask why." width="100%" />
 </a>
 
-### A model that doesn't change a decision is just office decor.
+<p align="center"><sub>↑ Click the banner to visit my portfolio: josesalas98.github.io/js_portfolio</sub></p>
 
-I'm a Data Scientist with six years of experience in aviation, retail, e-commerce, finance and healthcare. I take machine learning models from the business question to production: forecasting, classification, segmentation and natural language processing with LLMs in the cloud. Before I build anything, I ask what is really going on and what needs to change.
+<img src="./assets/me.svg" alt="My profile written as a Python class: José Salas, Data Scientist and ML / AI Engineer based in Cali, Colombia, working remotely (UTC-5). Six years in aviation, retail, e-commerce, finance and healthcare. Consumer lender: roll-rate forecast with MAPE from 22% to 7.6% and a credit risk model with Gini above 0.50. Global BPO: accuracy forecast with MAPE from about 18% to 5%, contact propensity model with Gini above 0.60 and an A/B test with a 15-25% higher contact rate, NLP on Azure OpenAI for about 4,000 calls a month, and churn, retention and segmentation models monitored with MLflow. Featured case: Demand-Driven Replenishment, error from 18.4% to 9.3% and an estimated US$3.28M less surplus stock. Keep calm and ask why." width="100%" />
 
-#### What I have done
-
-- **Consumer lender:** monthly forecast of roll rates (accounts moving to the next delinquency bucket). Error (MAPE) from 22% to 7.6%, used to raise early alerts.
-- **Global BPO:** monthly forecast of the operation's accuracy indicator. Error (MAPE) from about 18% to 5% against the previous model, validated with backtesting.
-- **Global BPO:** contact propensity model for outbound campaigns (Gini above 0.60). In an A/B test, model-guided dialing reached a 15–25% higher contact rate, a statistically significant difference.
-- **NLP with Azure OpenAI:** about 4,000 employee exit calls a month analyzed in production to explain attrition.
-- **Consumer lender:** credit risk model for a new product aimed at the highest-risk segment (Gini above 0.50).
-- **Global BPO:** churn, retention and segmentation models in production, versioned and monitored with MLflow.
-
-#### Featured case
-
-**[Demand-Driven Replenishment](https://josesalas98.github.io/js_portfolio/en/proyectos/demand-driven-replenishment/)** · How much should each store order? A 4-week demand forecast for 517 best-selling Walmart products (public M5 data) that learns from what customers wanted to buy, even on the days the shelf was empty. Error from 18.4% to 9.3% against "order the same as last year", and an estimated US$3.28M less surplus stock at the same service level. The case page has the business summary, the technical summary, a video and an interactive dashboard.
+**Featured case:** [Demand-Driven Replenishment](https://josesalas98.github.io/js_portfolio/en/proyectos/demand-driven-replenishment/): business summary, technical summary, video and interactive dashboard.
 
 #### Tools I work with
 
